@@ -1,12 +1,6 @@
 ---
 name: ui-ux 
-description:  Enforce UI and UX experience focused in principles.
----
-
-# UI/UX Rules for Agents
-
-> Apply these rules on every interface you build or modify — web, mobile, ecommerce, blog, portfolio, or app.
-
+description: Enforce UI and UX experience focused in principles, use it when a users need to improve UI, create frontend components/elements or need to creat a design system
 ---
 
 ## 1. Visual Hierarchy
